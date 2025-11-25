@@ -1,0 +1,22 @@
+{
+  "name": "@sen/config",
+  "version": "1.0.0",
+  "description": "Shared configuration management for Sen monorepo",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "bun test"
+  },
+  "keywords": [
+    "config",
+    "environment",
+    "monorepo"
+  ],
+  "author": "Sen",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
